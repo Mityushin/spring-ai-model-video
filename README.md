@@ -6,13 +6,13 @@ Shared video generation contracts for Java 17+ and Spring AI 2.0.3. This indepen
 
 ## Installation
 
-Run `mvn clean install` to install the development snapshot locally.
+Add the following dependency to your Maven project.
 
 ```xml
 <dependency>
   <groupId>io.github.mityushin</groupId>
   <artifactId>spring-ai-model-video</artifactId>
-  <version>0.1.0-SNAPSHOT</version>
+  <version>0.1.0</version>
 </dependency>
 ```
 

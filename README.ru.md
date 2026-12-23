@@ -6,7 +6,7 @@
 <dependency>
   <groupId>io.github.mityushin</groupId>
   <artifactId>spring-ai-model-video</artifactId>
-  <version>0.1.0-SNAPSHOT</version>
+  <version>0.1.0</version>
 </dependency>
 ```
 
@@ -37,6 +37,6 @@ VideoModel расширяет Spring AI Model<VideoPrompt, VideoResponse>. Video
 
 ## Сборка и миграция
 
-Установите библиотеку командой `mvn clean install`. Затем пересоберите spring-ai-higgsfield и spring-ai-sand-ai с установленными SDK. На чистом CI-агенте эти артефакты должны быть установлены или доступны через Maven-репозиторий.
+Для локальной сборки выполните `mvn clean install`. Для подключения опубликованной версии достаточно зависимости выше.
 
 Замените импорты общих типов из пакетов провайдеров на `io.github.mityushin.springai.video` и пересоберите приложение. Провайдерские модели и опции остаются в своих пакетах.
