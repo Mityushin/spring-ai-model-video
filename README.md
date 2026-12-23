@@ -50,3 +50,9 @@ Polling and downloading are optional provider operations. Pass the original job 
 Import shared types from `io.github.mityushin.springai.video`. Keep provider-specific models and options in their adapter packages. Rebuild consumers after changing imports.
 
 Licensed under the [MIT License](LICENSE).
+
+## Development
+
+Run `mvn verify` to check Java formatting, run tests and build the binary, source and Javadoc JARs. Use `mvn spring-javaformat:apply` to format Java and `python3 tools/format_pom.py --check` to check the POM.
+
+The optional `release` profile requires release versions, GPG signing and Maven Central credentials. Normal builds do not publish artifacts.
